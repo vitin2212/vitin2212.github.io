@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/5aa99475a1.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="spoti.css">
+    <title>Spotify</title>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="nav-logo">
+                <i class="fa-brands fa-spotify"></i>
+                <span>Spotify</span>
+            </div>
+
+            <div class="nav-library">
+                <div class="library-title">
+                    <i class="fa-solid fa-book"></i>
+                    <p>Sua Biblioteca</p>
+                </div>
+                <span class="plus">+</span>
+            </div>
+
+            <div class="nav-playlist">
+                <h5>Crie sua primeira playlist</h5>
+                <p>É fácil, vamos te ajudar.</p>
+                <button class="btn">Criar playlist</button>
+            </div>
+
+            <div class="nav-podcast">
+                <h5>Que tal seguir um podcast novo?</h5>
+                <p>Avisaremos você sobre novos episódios.</p>
+                <button class="btn">Explore podcasts</button>
+            </div>
+
+            <div class="nav-footer">
+                <a href="#">Legal</a>
+                <a href="#">Segurança e Centro de Privacidade</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Cookies</a>
+                <a href="#">Sobre anúncios</a>
+                <a href="#">Acessibilidade</a>
+            </div>
+
+            <button class="nav-lang-button">
+                <i class="fa-solid fa-globe"></i>
+                Português do Brasil
+            </button>
+        </nav>
+
+        <main>
+            <header>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="searchInput" placeholder="O que você quer ouvir?" type="text">
+                </div>
+            </header>
+
+            <section class="content">
+                <h2>Artistas populares</h2>
+                <div class="artists-grid"></div>
+
+                <h2>Álbuns populares</h2>
+                <div class="albums-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <div class="banner">
+        <div>
+            <h2>Testar o Premium de graça</h2>
+            <p>Inscreva-se para curtir música ilimitada e podcasts com poucos anúncios.</p>
+        </div>
+        <button>Inscreva-se grátis</button>
+    </div>
+
+    <script src="spoti.js"></script>
+</body>
+
+</html>

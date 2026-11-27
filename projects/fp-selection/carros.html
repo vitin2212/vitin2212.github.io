@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fonte Noto Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Noto+Sans:wght@100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="carros.css">
+
+    <title>FP Selection</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Logo FP Selection">
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+
+                <li>
+                    <a href="#">Carros</a>
+                </li>
+
+                <li>
+                    <a href="#">Fale conosco</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+
+        <div class="list">
+
+            <!-- Primeiro carro -->
+            <div class="item active">
+
+                <div class="car-img">
+                    <img src="img/1.png" alt="Porsche 911 Turbo">
+                </div>
+
+                <div class="content">
+                    <p class="car-information">
+                        Único dono
+                    </p>
+
+                    <h2>911 TURBO</h2>
+
+                    <p class="description">
+                        Modelo esportivo com alto desempenho,
+                        design moderno e acabamento sofisticado.
+                    </p>
+
+                    <button type="button" class="information">
+                        Saiba mais
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Segundo carro -->
+            <div class="item">
+
+                <div class="car-img">
+                    <img src="img/2.png" alt="Ferrari">
+                </div>
+
+                <div class="content">
+                    <p class="car-information">
+                        Baixa quilometragem
+                    </p>
+
+                    <h2>FERRARI</h2>
+
+                    <p class="description">
+                        Carro esportivo com desempenho elevado,
+                        visual marcante e tecnologia avançada.
+                    </p>
+
+                    <button type="button" class="information">
+                        Saiba mais
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Terceiro carro -->
+            <div class="item">
+
+                <div class="car-img">
+                    <img src="img/3.png" alt="Lamborghini">
+                </div>
+
+                <div class="content">
+                    <p class="car-information">
+                        Modelo exclusivo
+                    </p>
+
+                    <h2>LAMBORGHINI</h2>
+
+                    <p class="description">
+                        Design agressivo, motor de alto desempenho
+                        e acabamento exclusivo.
+                    </p>
+
+                    <button type="button" class="information">
+                        Saiba mais
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Botões de navegação -->
+        <div class="arrows">
+
+            <button type="button" id="previous" aria-label="Carro anterior">
+                <img src="img/arrow.png" alt="">
+            </button>
+
+            <button type="button" id="next" aria-label="Próximo carro">
+                <img src="img/arrow.png" alt="">
+            </button>
+
+        </div>
+
+        <!-- Indicadores -->
+        <div class="indicators">
+
+            <div class="number">
+                01
+            </div>
+
+            <ul>
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+            </ul>
+
+        </div>
+
+    </section>
+    <script src="./carros.js"></script>
+
+</body>
+
+</html>
